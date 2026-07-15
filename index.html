@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Python Full-Stack App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Python Full-Stack Task Manager</h1>
+      <p>Create and manage tasks with a simple Flask backend and modern frontend.</p>
+
+      <form id="task-form">
+        <input id="task-input" type="text" placeholder="Enter a new task" required />
+        <button type="submit">Add Task</button>
+      </form>
+
+      <ul id="task-list"></ul>
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+  </body>
+</html>
